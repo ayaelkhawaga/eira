@@ -1,5 +1,5 @@
 import React from "react";
-import Loginsignup from "../components/loginsignup.jsx";
+import Loginsignup from "./components/loginSignup/loginsignup.jsx";
 
 
 
